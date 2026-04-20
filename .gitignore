@@ -1,0 +1,19 @@
+# Large data files — obtain separately (see README)
+*.csv
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+venv/
+env/
+
+# Streamlit cache
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
